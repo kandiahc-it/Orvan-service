@@ -13,10 +13,25 @@
 
 # misc
 .DS_Store
+.env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
+
+# backend secrets, caches, local dev DBs & mock stores
+backend/.env
+backend/.env.*
+!backend/.env.example
+__pycache__/
+*.py[cod]
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+/backend/database/lancedb_data/
+/backend/storage/r2_mock/
+/demo-screenshots/
 
 npm-debug.log*
 yarn-debug.log*

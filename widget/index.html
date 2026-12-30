@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORVAN Widget Integration Demo</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #090d16;
+      color: #f1f5f9;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      text-align: center;
+      padding: 24px;
+    }
+
+    .card {
+      background: #111827;
+      border: 1px solid #1f2937;
+      padding: 32px;
+      border-radius: 16px;
+      max-width: 600px;
+    }
+
+    h1 {
+      color: #818cf8;
+      margin-top: 0;
+    }
+
+    code {
+      background: #1e293b;
+      padding: 4px 8px;
+      border-radius: 6px;
+      color: #38bdf8;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h1>ORVAN AI Customer Support</h1>
+    <p>This demo page illustrates third-party merchant integration with the isolated zero-hallucination chat widget.</p>
+    <p>The floating launcher in the bottom right corner initializes from the snippet:</p>
+    <code>&lt;script src="./src/orvan-widget.js" data-tenant-id="ten_demo123"&gt;&lt;/script&gt;</code>
+  </div>
+
+
+  <!-- Embed Widget -->
+  <script src="./src/orvan-widget.js" data-tenant-id="ten_demo123" data-employee-id="emp_demo123"
+    data-api-base="http://localhost:8000" data-title="Nova Support AI" data-primary-color="#4F46E5">
+    </script>
+</body>
+
+</html>
