@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { Bot, ShieldCheck, ArrowRight, UserPlus } from 'lucide-react';
+import { ShieldCheck, ArrowRight, UserPlus } from 'lucide-react';
+import OrvanLogo from './OrvanLogo';
 import './Footer.css';
 
 function Footer() {
@@ -50,9 +51,7 @@ function Footer() {
           {/* Brand */}
           <div className="footer__brand">
             <Link to="/" className="footer__logo" style={{ textDecoration: 'none' }}>
-              <div className="footer__logo-icon">
-                <Bot size={18} strokeWidth={2} color="#818CF8" />
-              </div>
+              <OrvanLogo size={34} />
               <span className="footer__logo-name">ORVAN</span>
             </Link>
             <p className="footer__tagline">"Your AI employee, built around your business."</p>

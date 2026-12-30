@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import { Bot } from 'lucide-react';
 import api from '../services/api';
+import OrvanLogo from '../components/OrvanLogo';
 import './Dashboard.css';
 
 function Register() {
@@ -53,7 +53,7 @@ function Register() {
       <div className="auth-card">
         <div className="auth-header">
           <div className="auth-logo">
-            <Bot size={24} color="#818CF8" />
+            <OrvanLogo size={32} />
             <span>ORVAN AI</span>
           </div>
           <h1 className="auth-title">Onboard Organization</h1>

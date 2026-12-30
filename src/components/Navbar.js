@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { Bot, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
+import OrvanLogo from './OrvanLogo';
 import './Navbar.css';
 
 function Navbar({ scrolled }) {
@@ -23,9 +24,7 @@ function Navbar({ scrolled }) {
       <div className="navbar__inner container">
         {/* Logo */}
         <Link to="/" className="navbar__logo" style={{ textDecoration: 'none' }}>
-          <div className="navbar__logo-icon">
-            <Bot size={18} strokeWidth={2} color="#818CF8" />
-          </div>
+          <OrvanLogo size={36} />
           <span className="navbar__logo-text">ORVAN</span>
           <div className="navbar__cktech">Powered by CK Tech</div>
         </Link>

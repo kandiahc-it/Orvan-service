@@ -12,6 +12,7 @@ import {
   Settings as SettingsIcon
 } from 'lucide-react';
 import api from '../services/api';
+import OrvanLogo from '../components/OrvanLogo';
 import './Dashboard.css';
 
 function DashboardLayout() {
@@ -63,9 +64,7 @@ function DashboardLayout() {
       {/* Sidebar */}
       <aside className="dashboard-sidebar">
         <div className="sidebar-brand">
-          <div style={{ background: '#4F46E5', padding: '6px', borderRadius: '8px', display: 'flex' }}>
-            <Bot size={20} color="#ffffff" />
-          </div>
+          <OrvanLogo size={32} />
           <div>
             <div style={{ fontWeight: 700, fontSize: '16px', letterSpacing: '-0.3px' }}>ORVAN AI</div>
             <div style={{ fontSize: '11px', color: '#818CF8' }}>Control Plane</div>
