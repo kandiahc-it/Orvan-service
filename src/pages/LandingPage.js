@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom';
 import '../App.css';
 import Navbar from '../components/Navbar';
 import Hero from '../components/Hero';
+import VideoShowcase from '../components/VideoShowcase';
 import ComparisonMatrix from '../components/ComparisonMatrix';
 import CorePillars from '../components/CorePillars';
 import ArchitectureBreakdown from '../components/ArchitectureBreakdown';
@@ -35,6 +36,7 @@ function LandingPage() {
     <div className="App">
       <Navbar scrolled={scrolled} />
       <Hero />
+      <VideoShowcase />
       <ComparisonMatrix />
       <CorePillars />
       <ArchitectureBreakdown />
